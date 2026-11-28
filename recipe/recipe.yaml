@@ -37,7 +37,7 @@ requirements:
     # see: https://github.com/wasmerio/wasmer/issues/6606
     # - cargo-auditable
     - cargo-bundle-licenses
-    - pkg-config
+    - pkgconf
   host:
     - libffi
     - openssl
