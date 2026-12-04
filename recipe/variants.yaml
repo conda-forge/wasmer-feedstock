@@ -9,7 +9,7 @@ c_stdlib_version:
       # otherwise fails with:
       #  rust-lld: error: undefined symbol: __libc_single_threaded
       - "2.34"
-  - if: osx and arm64
+  - if: osx
     then:
       # otherwise fails with:
       #     = note: Undefined symbols for architecture arm64:
