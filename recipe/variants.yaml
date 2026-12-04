@@ -2,7 +2,7 @@ llvmdev:
   - if: linux
     then:
       # keep aligned with `LLVM_SYS_XXX_PREFIX` in `build-wasmer.sh`
-      - "22"
+      - "23"
 c_stdlib_version:
   - if: linux and x86_64
     then:
@@ -14,7 +14,7 @@ c_stdlib_version:
       # otherwise fails with:
       #     = note: Undefined symbols for architecture arm64:
       #               "___unw_add_find_dynamic_unwind_sections", referenced from:
-      - '15.0'
+      - "15.0"
 MACOSX_SDK_VERSION:
   - if: osx and arm64
-    then: '26'
+    then: "26"
