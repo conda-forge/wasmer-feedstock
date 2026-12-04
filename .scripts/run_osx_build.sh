@@ -43,10 +43,7 @@ fi
 ( startgroup "Provisioning base env with pixi" ) 2> /dev/null
 
 echo Installing pixi
-PIXI_INSTALLER="$(mktemp)"
-curl --fail --retry 5 --retry-delay 5 -sSL -o "${PIXI_INSTALLER}" https://pixi.sh/install.sh
-bash "${PIXI_INSTALLER}"
-rm -f "${PIXI_INSTALLER}"
+curl -fsSL https://pixi.sh/install.sh | bash
 export PATH="~/.pixi/bin:$PATH"
 
 pushd "${FEEDSTOCK_ROOT}"
